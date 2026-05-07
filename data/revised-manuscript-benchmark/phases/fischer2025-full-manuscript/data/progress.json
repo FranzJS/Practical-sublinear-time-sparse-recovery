@@ -1,0 +1,12 @@
+{
+  "benchmark_label": "fischer2025-full-manuscript-benchmark",
+  "complete": true,
+  "completed_chunks": 194,
+  "completed_conditions": 1980,
+  "completed_trial_rows": 198000,
+  "running_chunk": null,
+  "total_chunks": 194,
+  "total_conditions": 1980,
+  "total_trial_rows": 198000,
+  "updated_utc": "2026-05-05T19:15:44+00:00"
+}

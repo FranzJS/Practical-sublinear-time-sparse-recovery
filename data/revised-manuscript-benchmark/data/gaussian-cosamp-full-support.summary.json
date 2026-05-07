@@ -1,0 +1,33 @@
+{
+  "command": [
+    "/home/franz/miniconda3/envs/quantum_gpu/bin/python",
+    "/home/franz/Documents/Research/Fast Compressed Sensing Wiki/code/python/run_gaussian_cosamp_baseline_benchmark.py",
+    "--mode",
+    "main-full-support",
+    "--output-dir",
+    "/home/franz/Documents/Research/Fast Compressed Sensing Wiki/lab/validation-checks/revised-manuscript-benchmark/phases/gaussian-cosamp-full-support",
+    "--n-values",
+    "16384",
+    "--k",
+    "32",
+    "--trials",
+    "100",
+    "--jobs",
+    "4",
+    "--max-iters",
+    "10",
+    "--early-stop-tol",
+    "0.0001",
+    "--progress-interval",
+    "10.0",
+    "--condition-chunk-size",
+    "1",
+    "--baseline-only",
+    "--force-build"
+  ],
+  "completed_utc": "2026-05-06T17:12:50+00:00",
+  "output_dir": "/home/franz/Documents/Research/Fast Compressed Sensing Wiki/lab/validation-checks/revised-manuscript-benchmark/phases/gaussian-cosamp-full-support",
+  "phase_id": "gaussian-cosamp-full-support",
+  "return_code": 0,
+  "wall_time_seconds": 79025.91240871104
+}

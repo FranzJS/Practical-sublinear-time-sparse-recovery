@@ -1,0 +1,10 @@
+{
+  "completed_utc": "2026-05-06T17:12:50+00:00",
+  "mean_recover_time_seconds_by_method": {
+    "gaussian-cosamp": 12.87981851363604
+  },
+  "method_trial_rows": 19200,
+  "sum_mean_total_time_seconds": 307642.535562,
+  "summary_rows": 192,
+  "wall_time_seconds": 79020.61897083698
+}

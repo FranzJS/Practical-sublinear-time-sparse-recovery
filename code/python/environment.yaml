@@ -1,0 +1,10 @@
+name: fast-cs-wiki
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.4.4
+  - scipy=1.16.3
+  - pytest=9.0.2
+  - hypothesis=6.151.10
+  - matplotlib=3.10.8

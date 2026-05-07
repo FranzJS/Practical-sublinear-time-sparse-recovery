@@ -1,0 +1,10 @@
+{
+  "completed_phases": [
+    "fischer2025-full-manuscript",
+    "gaussian-cosamp-full-support",
+    "gaussian-cosamp-runtime-scaling"
+  ],
+  "completed_utc": "2026-05-06T17:19:08+00:00",
+  "output_dir": "/home/franz/Documents/Research/Fast Compressed Sensing Wiki/lab/validation-checks/revised-manuscript-benchmark",
+  "wall_time_seconds": 149699.97146496596
+}

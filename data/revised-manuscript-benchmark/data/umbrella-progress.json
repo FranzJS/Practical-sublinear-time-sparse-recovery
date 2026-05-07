@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "completed_phases": [
+    "fischer2025-full-manuscript",
+    "gaussian-cosamp-full-support",
+    "gaussian-cosamp-runtime-scaling"
+  ],
+  "elapsed_seconds": 149699.971289508,
+  "running_phase": null,
+  "total_phases": 3,
+  "updated_utc": "2026-05-06T17:19:08+00:00"
+}

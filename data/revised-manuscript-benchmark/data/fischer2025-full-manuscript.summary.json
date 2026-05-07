@@ -1,0 +1,24 @@
+{
+  "command": [
+    "/home/franz/miniconda3/envs/quantum_gpu/bin/python",
+    "/home/franz/Documents/Research/Fast Compressed Sensing Wiki/code/python/run_fischer2025_full_manuscript_benchmark.py",
+    "--output-dir",
+    "/home/franz/Documents/Research/Fast Compressed Sensing Wiki/lab/validation-checks/revised-manuscript-benchmark/phases/fischer2025-full-manuscript",
+    "--jobs",
+    "4",
+    "--main-trials",
+    "100",
+    "--diagnostic-trials",
+    "100",
+    "--sections",
+    "all",
+    "--progress-interval",
+    "10.0",
+    "--force-build"
+  ],
+  "completed_utc": "2026-05-05T19:15:44+00:00",
+  "output_dir": "/home/franz/Documents/Research/Fast Compressed Sensing Wiki/lab/validation-checks/revised-manuscript-benchmark/phases/fischer2025-full-manuscript",
+  "phase_id": "fischer2025-full-manuscript",
+  "return_code": 0,
+  "wall_time_seconds": 70295.336668898
+}

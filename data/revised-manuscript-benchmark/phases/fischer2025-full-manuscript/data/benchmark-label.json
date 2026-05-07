@@ -1,0 +1,6 @@
+{
+  "benchmark_label": "fischer2025-full-manuscript-benchmark",
+  "output_dir": "/home/franz/Documents/Research/Fast Compressed Sensing Wiki/lab/validation-checks/revised-manuscript-benchmark/phases/fischer2025-full-manuscript",
+  "related_benchmark": "fischer2025-36h-main-subset uses a separate output directory and trial policy.",
+  "updated_utc": "2026-05-04T23:44:14+00:00"
+}

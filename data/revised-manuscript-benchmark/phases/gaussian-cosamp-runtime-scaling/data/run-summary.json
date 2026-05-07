@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-05-06T17:19:08+00:00",
+  "mean_recover_time_seconds_by_method": {
+    "fischer2025": 0.0003748739111111111,
+    "gaussian-cosamp": 9.8649170986
+  },
+  "method_trial_rows": 180,
+  "sum_mean_total_time_seconds": 1137.8451247,
+  "summary_rows": 18,
+  "wall_time_seconds": 373.3365859320038
+}
