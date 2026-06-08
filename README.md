@@ -61,6 +61,16 @@ or install equivalent Python 3.12 packages:
 python -m pip install numpy scipy matplotlib pytest hypothesis
 ```
 
+For Codex Cloud or other fresh automation environments, you can also run the
+checked-in setup helper:
+
+```bash
+scripts/setup_codex_cloud.sh
+```
+
+The helper installs the Python dependencies, builds the C++ binaries, and runs a
+quick C++ smoke test without launching the full manuscript benchmark.
+
 ## Regenerate Figures
 
 From the repository root:
